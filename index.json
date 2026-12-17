@@ -632,6 +632,17 @@
             "name": "AO-Workshop"
           },
           "url": "https://github.com/ExrolTools/AONails-Installer/releases/download/1.6.55/com.ao-workshop.aonails-installer-1.6.55.zip"
+        },
+        "1.6.56": {
+          "name": "com.ao-workshop.aonails-installer",
+          "version": "1.6.56",
+          "displayName": "AO Nails Auto Installer",
+          "description": "Auto installer and asset manager for AO Nails.",
+          "unity": "2022.3",
+          "author": {
+            "name": "AO-Workshop"
+          },
+          "url": "https://github.com/ExrolTools/AONails-Installer/releases/download/1.6.56/com.ao-workshop.aonails-installer-1.6.56.zip"
         }
       }
     }
